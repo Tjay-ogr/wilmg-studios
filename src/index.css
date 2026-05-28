@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@keyframes spotlight {
+  0% {
+    opacity: 0;
+    transform: translate(-72%, -62%) scale(0.5);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(1);
+  }
+}
+
+.animate-spotlight {
+  animation: spotlight 2s ease 0.5s 1 forwards;
+}
+
+.loader {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(245, 241, 232, 0.2);
+  border-top-color: #b9975b;
+  border-radius: 999px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.input {
+  width: 100%;
+  border: 1px solid rgba(245, 241, 232, 0.12);
+  background: rgba(0, 0, 0, 0.35);
+  color: #f5f1e8;
+  padding: 1rem;
+  outline: none;
+  border-radius: 1rem;
+}
+
+.input::placeholder {
+  color: rgba(245, 241, 232, 0.45);
+}
+
+.input:focus {
+  border-color: rgba(185, 151, 91, 0.75);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid rgba(245, 241, 232, 0.12);
+  background: rgba(0, 0, 0, 0.35);
+  color: #f5f1e8;
+  padding: 1rem;
+  outline: none;
+  border-radius: 1rem;
+}
+
+.input::placeholder {
+  color: rgba(245, 241, 232, 0.45);
+}
+
+.input:focus {
+  border-color: rgba(185, 151, 91, 0.75);
+}
+
+.font-serif {
+  font-family: "Times New Roman", serif;
+}
